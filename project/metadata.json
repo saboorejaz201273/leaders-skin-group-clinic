@@ -1,0 +1,6 @@
+{
+  "name": "Leaders Skin Group & Clinic",
+  "description": "Luxury dermatology and aesthetic medical clinic in Doha, Qatar. Advanced laser treatments, HydraFacial, PRP therapy, botox, fillers, and skin rejuvenation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
